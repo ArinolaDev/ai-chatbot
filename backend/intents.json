@@ -1,0 +1,182 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Hi there",
+        "Hello there",
+        "Hey there",
+        "What's up",
+        "How are you"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! I'm here to assist you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Talk to you later",
+        "I'm leaving",
+        "Exit",
+        "Quit",
+        "See ya"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Bye! Come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot",
+        "I appreciate it",
+        "Thank you very much",
+        "Much appreciated"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "Who are you",
+        "What are you",
+        "Tell me about yourself",
+        "What can you do",
+        "Are you a bot",
+        "What is your purpose",
+        "What is this chatbot",
+        "Explain yourself"
+      ],
+      "responses": [
+        "I am an AI customer support chatbot designed to help you with products and questions.",
+        "I'm a chatbot that helps users find products and get support.",
+        "I assist users with product information and general questions."
+      ]
+    },
+    {
+      "tag": "products",
+      "patterns": [
+        "What products do you have",
+        "What are you selling",
+        "Show me your products",
+        "What do you sell",
+        "List your products",
+        "What items do you have",
+        "Available products",
+        "What can I buy",
+        "Do you have products",
+        "product list",
+        "What product do you offer"
+      ],
+      "responses": [
+        "We sell laptops, smartphones, headphones, and accessories.",
+        "Our products include laptops, phones, and tech accessories.",
+        "You can buy electronics like laptops, phones, and gadgets."
+      ]
+    },
+    {
+      "tag": "price",
+      "patterns": [
+        "How much is a laptop",
+        "Price of phone",
+        "What is the cost",
+        "How much do your products cost",
+        "Price list",
+        "How expensive are your items",
+        "What are your prices"
+      ],
+      "responses": [
+        "Prices vary. Laptops start from $500 and phones from $300.",
+        "Our products have different prices depending on type and brand.",
+        "We offer affordable pricing on all our products."
+      ]
+    },
+    {
+      "tag": "order",
+      "patterns": [
+        "I want to order",
+        "How do I buy",
+        "How can I order",
+        "I want to purchase",
+        "Help me buy",
+        "Place an order",
+        "Buy product"
+      ],
+      "responses": [
+        "You can place an order by selecting a product and proceeding to checkout.",
+        "To order, choose a product and follow the checkout process.",
+        "Ordering is easy—just pick a product and proceed."
+      ]
+    },
+    {
+      "tag": "delivery",
+      "patterns": [
+        "Do you deliver",
+        "Delivery time",
+        "How long does delivery take",
+        "Shipping options",
+        "Do you ship",
+        "Delivery available"
+      ],
+      "responses": [
+        "Yes, we deliver. It usually takes 3–5 business days.",
+        "We offer fast delivery within a few days depending on location.",
+        "Shipping is available and takes 3–5 days on average."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "I have a complaint",
+        "This is bad service",
+        "I'm not happy",
+        "Your product is broken",
+        "I want to report an issue",
+        "I'm dissatisfied",
+        "This is not working"
+      ],
+      "responses": [
+        "I'm sorry about that. Please explain the issue so we can help you.",
+        "We apologize for the inconvenience. We'll fix this for you.",
+        "Sorry for the trouble. Let me help you resolve it."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help me",
+        "I need help",
+        "Can you help me",
+        "Support",
+        "I need assistance",
+        "Please help",
+        "Assist me"
+      ],
+      "responses": [
+        "Of course! How can I help you?",
+        "I'm here to help. Tell me your issue.",
+        "Sure, what do you need assistance with?"
+      ]
+    }
+  ]
+}
